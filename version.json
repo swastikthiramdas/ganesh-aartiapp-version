@@ -3,12 +3,3 @@
   "force_update": false,
   "update_message": "New aartis added! Update for the best experience 🙏"
 }
-```
-- Commit and save it
-
-**Step 3: Get the RAW file URL**
-- Open the file in GitHub
-- Click the **"Raw"** button at the top right
-- Copy the URL from the browser — it will look like:
-```
-https://raw.githubusercontent.com/your-username/my-app-config/main/version.json
